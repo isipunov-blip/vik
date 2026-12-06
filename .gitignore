@@ -1,0 +1,41 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Подпись release-сборки — НЕ коммитим (содержит пароль и ключ).
+# Сделайте резервную копию keystore/ и keystore.properties!
+/keystore
+keystore.properties
+*.jks
+*.keystore
+
+# локальная раздача APK
+/share
+
+# сырые скриншоты для пересборки комплекта RuStore
+/shot
+
+# Резервная копия ключа подписи (секрет — не в git)
+/backup-keys
+
+# служебные файлы и артефакты
+/_o.txt
+/_e.txt
+/s.xml
+/f.xml
+/publication/*.apk
+/publication/*.zip
+/publication/screenshots/Снимок*
+/_commit_msg.txt
