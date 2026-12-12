@@ -38,5 +38,10 @@ class MainActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnTips).setOnClickListener {
             startActivity(Intent(this, TipsActivity::class.java))
         }
+
+        // Шестерёнка — настройки (тема и контакты)
+        findViewById<android.widget.ImageButton>(R.id.btnSettings).setOnClickListener {
+            startActivity(Intent(this, SettingsActivity::class.java))
+        }
     }
 }
