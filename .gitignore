@@ -44,3 +44,6 @@ keystore.properties
 /u.xml
 /f.xml
 /s.xml
+
+# git-репозиторий сайта (отдельный проект)
+/_vgit
