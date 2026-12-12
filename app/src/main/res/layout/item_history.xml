@@ -30,7 +30,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Сумма"
-            android:textColor="#FF0000"
+            android:textColor="?attr/colorPrimary"
             android:textSize="18sp" />
 
         <TextView

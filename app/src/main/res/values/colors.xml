@@ -2,4 +2,18 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Палитра «ВиК» — та же, что на сайте (светлая тема) -->
+    <color name="brand">#2F7D8B</color>
+    <color name="on_brand">#FFFFFF</color>
+    <color name="brand_soft">#E6F1F2</color>
+    <color name="brand_dark">#1E5A66</color>
+
+    <color name="bg">#F5F8F7</color>
+    <color name="bg_alt">#EDF3F2</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="ink">#17262C</color>
+    <color name="ink_soft">#42555C</color>
+    <color name="muted">#6C7F86</color>
+    <color name="line">#DCE6E4</color>
 </resources>

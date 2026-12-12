@@ -28,8 +28,8 @@ android {
         minSdk = 26
         targetSdk = 37
         // Обновление: versionCode должен строго возрастать при каждой публикации.
-        versionCode = 4
-        versionName = "1.3"
+        versionCode = 5
+        versionName = "1.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

@@ -20,7 +20,7 @@
         android:layout_height="wrap_content"
         android:textSize="16sp"
         android:textStyle="bold"
-        android:textColor="#FF0000"
+        android:textColor="?attr/colorPrimary"
         android:text="1000 ₽"/>
 
 </LinearLayout>

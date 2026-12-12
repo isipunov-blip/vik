@@ -22,6 +22,7 @@ import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.content.ContextCompat
 import androidx.core.content.FileProvider
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
@@ -211,7 +212,7 @@ class ChecklistActivity : AppCompatActivity() {
                     text = if (value.isBlank()) "Выберите…" else value
                     textSize = 16f
                     setPadding(dp(12), dp(12), dp(12), dp(12))
-                    setBackgroundColor(0x22808080)
+                    setBackgroundColor(ContextCompat.getColor(this@ChecklistActivity, R.color.bg_alt))
                     isClickable = true
                     isFocusable = true
                     setOnClickListener { showChoice(field, this) }
@@ -266,7 +267,7 @@ class ChecklistActivity : AppCompatActivity() {
         val thumb = ImageView(this).apply {
             layoutParams = LinearLayout.LayoutParams(dp(72), dp(72))
             scaleType = ImageView.ScaleType.CENTER_CROP
-            setBackgroundColor(0x22808080)
+            setBackgroundColor(ContextCompat.getColor(this@ChecklistActivity, R.color.bg_alt))
             if (savedPath != null) {
                 loadThumb(savedPath)?.let { setImageBitmap(it) }
                 isClickable = true
@@ -323,7 +324,7 @@ class ChecklistActivity : AppCompatActivity() {
             textSize = 24f
             setTypeface(typeface, Typeface.BOLD)
             gravity = Gravity.CENTER
-            setTextColor(0xFFD32F2F.toInt())
+            setTextColor(ContextCompat.getColor(this@ChecklistActivity, R.color.brand))
             setPadding(0, dp(12), 0, dp(8))
             text = "Итого: ${currentTotal.toInt()} ₽"
         }

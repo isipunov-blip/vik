@@ -13,10 +13,10 @@
         android:text="Итого: 0 ₽"
         android:textSize="28sp"
         android:textStyle="bold"
-        android:textColor="#FF0000"
+        android:textColor="?attr/colorPrimary"
         android:gravity="center"
         android:padding="16dp"
-        android:background="#1E1E1E"
+        android:background="@color/bg_alt"
         android:layout_marginBottom="16dp"/>
 
     <!-- Заголовок -->
